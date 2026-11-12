@@ -5,6 +5,21 @@
   "feed_url": "https://rhetorlist.net/feed.json",
   "items": [
     {
+      "id": "https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus",
+      "content_html": "<h1>New Book Added:</h1><p>Navigating Space On and Beyond Campus by Eric Detweiler and Nate Kreuter. Published on 11-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus\">https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus"
+    },
+    {
+      "id": "https://wacclearinghouse.org/books/international/la/practicas-digitales/",
+      "content_html": "<h1>New Book Added:</h1><p>A Scribe, a Photographer, and a Vendor: Digitaliteracy Practices in a Working-Class Neighborhood in Mexico City by Judy Kalman and Patricia Valdivia. Published on 11-11-2026.</p><p>Link to book: <a href=\"https://wacclearinghouse.org/books/international/la/practicas-digitales/\">https://wacclearinghouse.org/books/international/la/practicas-digitales/</a></p>",
+      "url": "https://wacclearinghouse.org/books/international/la/practicas-digitales/"
+    },
+    {
+      "id": "https://upcolorado.com/utah-state-university-press/lit-to-lit",
+      "content_html": "<h1>New Book Added:</h1><p>Lit to Lit: Composition/Rhetoric and the Literary Arts by Eli Goldblatt and Jonathan Alexander. Published on 11-11-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/lit-to-lit\">https://upcolorado.com/utah-state-university-press/lit-to-lit</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/lit-to-lit"
+    },
+    {
       "id": "https://ccdigitalpress.org/sonic-abundance",
       "content_html": "<h1>New Book Added:</h1><p>Sonic Abundance by Crystal VanKooten and Harley Ferris. Published on 10-21-2026.</p><p>Link to book: <a href=\"https://ccdigitalpress.org/sonic-abundance\">https://ccdigitalpress.org/sonic-abundance</a></p>",
       "url": "https://ccdigitalpress.org/sonic-abundance"
