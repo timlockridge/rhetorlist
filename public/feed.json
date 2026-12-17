@@ -5,6 +5,41 @@
   "feed_url": "https://rhetorlist.net/feed.json",
   "items": [
     {
+      "id": "https://upcolorado.com/utah-state-university-press/becoming-writers",
+      "content_html": "<h1>New Book Added:</h1><p>Becoming Writers: Twenty-First-Century Ways of Composing by Karen Lunsford, Carl Whithaus, and Jonathan Alexander. Published on 12-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/becoming-writers\">https://upcolorado.com/utah-state-university-press/becoming-writers</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/becoming-writers"
+    },
+    {
+      "id": "https://upcolorado.com/utah-state-university-press/anticapitalist-technology-design",
+      "content_html": "<h1>New Book Added:</h1><p>Anticapitalist Technology Design: Equitable Futures for Technology in Rhetoric and Composition by Angela Glotfelter. Published on 12-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/anticapitalist-technology-design\">https://upcolorado.com/utah-state-university-press/anticapitalist-technology-design</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/anticapitalist-technology-design"
+    },
+    {
+      "id": "https://upcolorado.com/utah-state-university-press/semantic-tectonics",
+      "content_html": "<h1>New Book Added:</h1><p>Semantic Tectonics: Writing Studies, Intersubjectivity, and the End of Solipsism by Dylan B. Dryer. Published on 12-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/semantic-tectonics\">https://upcolorado.com/utah-state-university-press/semantic-tectonics</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/semantic-tectonics"
+    },
+    {
+      "id": "https://wacclearinghouse.org/books/practice/rutz/",
+      "content_html": "<h1>New Book Added:</h1><p>Collected Interviews from The WAC Journal: 2003-2016 by Carol Rutz. Published on 12-03-2026.</p><p>Link to book: <a href=\"https://wacclearinghouse.org/books/practice/rutz/\">https://wacclearinghouse.org/books/practice/rutz/</a></p>",
+      "url": "https://wacclearinghouse.org/books/practice/rutz/"
+    },
+    {
+      "id": "https://wacclearinghouse.org/books/international/wrab2023v2/",
+      "content_html": "<h1>New Book Added:</h1><p>From Early Literacy Learning to Writing in Work Life: Situating Writing Development Across Classrooms, Institutions, and Communities by Gustaf Skar, Jonathan Marine, and Paul M. Rogers. Published on 11-24-2026.</p><p>Link to book: <a href=\"https://wacclearinghouse.org/books/international/wrab2023v2/\">https://wacclearinghouse.org/books/international/wrab2023v2/</a></p>",
+      "url": "https://wacclearinghouse.org/books/international/wrab2023v2/"
+    },
+    {
+      "id": "https://wacclearinghouse.org/books/international/wrab2023v1/",
+      "content_html": "<h1>New Book Added:</h1><p>From Early Literacy Learning to Writing in Professional Life: Tracing Writing Development Through Theory, Process, and Method by Gustaf Skar, Jonathan Marine, and Paul M. Rogers. Published on 11-24-2026.</p><p>Link to book: <a href=\"https://wacclearinghouse.org/books/international/wrab2023v1/\">https://wacclearinghouse.org/books/international/wrab2023v1/</a></p>",
+      "url": "https://wacclearinghouse.org/books/international/wrab2023v1/"
+    },
+    {
+      "id": "https://upcolorado.com/utah-state-university-press/reconceptualizing-response",
+      "content_html": "<h1>New Book Added:</h1><p>Reconceptualizing Response: Using Instructor Feedback to Promote Linguistic Justice by Kelly Blewett, Justine Post, and Lizbett Tinoco. Published on 11-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/reconceptualizing-response\">https://upcolorado.com/utah-state-university-press/reconceptualizing-response</a></p>",
+      "url": "https://upcolorado.com/utah-state-university-press/reconceptualizing-response"
+    },
+    {
       "id": "https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus",
       "content_html": "<h1>New Book Added:</h1><p>Navigating Space On and Beyond Campus by Eric Detweiler and Nate Kreuter. Published on 11-01-2026.</p><p>Link to book: <a href=\"https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus\">https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus</a></p>",
       "url": "https://upcolorado.com/utah-state-university-press/navigating-space-on-and-beyond-campus"
